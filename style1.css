@@ -1,0 +1,113 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body
+{
+       background-color: black;
+       overflow: hidden;
+}
+
+.space
+{
+    width: 100%;
+    height: 729px;
+    background-color: black;
+    display: flex;
+   background-image: url(stars.png);
+   animation:rotaion 50s  infinite alternate-reverse ;
+}
+@keyframes  rotaion  {
+     0%{
+      
+        transform: rotate(0deg);
+     }
+     50%{
+        transform: rotate(15deg);
+        
+     }
+}
+
+ .sun
+ 
+ {
+   width: 150px;
+   height: 150px;
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   background-color: #DCB136;
+   translate: -50% -50%;
+   border-radius: 50%;
+   box-shadow: 3px 3px 50px  #DCB136 ;
+   animation: shadow  20s  infinite  ;  
+ }
+
+ @keyframes shadow {
+    0%{
+      box-shadow: 4px 4px 50px  #DCB136 ;
+    }
+
+    25%{
+      box-shadow: 4px 4px 100px #DCB136 ;
+    }
+   50%{
+      box-shadow: 4px 4px 150px  #DCB136 ;
+
+   }
+ }
+
+ .earth
+ {
+   width: 75px;
+   height: 75px;
+   border-radius: 50%;
+   position: relative;
+   bottom: 140px;
+   right: 60px;
+   transform-origin: 190px 190px;
+   background-image: url(earth.png);
+   animation: earth 9s  infinite linear ;
+ }
+
+  /*moon */
+ .earth:after
+ {
+      content: "";
+      width: 40px;
+      height: 40px;
+      background-color: white;
+      border-radius: 50%;
+      position: absolute;
+      bottom: 80px;
+      left: -15px;
+      transform-origin: 55px 75px;
+      background-image: url(moon.jpg);
+      animation: moon 5s linear infinite;
+ }
+
+  @keyframes earth
+   {
+   from
+   {
+       transform:  rotate(0deg);
+    }
+    to
+    {
+      transform: rotate(360deg);
+    }
+ }
+
+   @keyframes moon
+   {
+   from
+   {
+       transform: rotate(0deg);
+    }
+    to
+    {
+      transform: rotate(360deg);
+    }
+ }
+
